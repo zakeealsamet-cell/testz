@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #e8f0fe;
+    text-align: center;
+}
+
+.register-box {
+    background: white;
+    padding: 20px;
+    margin: 80px auto;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="register-box">
+    <h2>إنشاء حساب</h2>
+
+    <form>
+        <input type="text" placeholder="اسم المستخدم" required>
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <input type="password" placeholder="كلمة المرور" required>
+        <input type="password" placeholder="تأكيد كلمة المرور" required>
+
+        <button type="submit">تسجيل</button>
+    </form>
+
+    <!-- الرجوع لصفحة تسجيل الدخول -->
+    <a href="login.html">لديك حساب؟ تسجيل الدخول</a>
+</div>
+
+</body>
+</html>
